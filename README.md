@@ -1,10 +1,7 @@
-# ciel
+Ciel
 
-A new Flutter project.
-j ai vraiment essayer de faire ça en 3h mais ligament croisé et je le finis aujourd hui 
+Application météo en Flutter connectée à l'API OpenWeatherMap : recherche par ville et affichage des conditions actuelles (projet de Licence, ESMT, 2023).
 
-je suis en L3 DAR a l ESMT 
+Stack : Flutter, Dart, http, API OpenWeatherMap
 
-je m appelle abdourahamane Abdoulaye Ida 
-
-
+Lancer : flutter pub get puis flutter run
